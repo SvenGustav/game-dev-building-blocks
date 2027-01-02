@@ -4,7 +4,7 @@ An awesome-style index of open-source GitHub repositories that can be assembled 
 
 > **Start with a working base.** Pick an engine or framework, clone a starter or complete sample, then add only the systems that fit that stack. Check each repository's license, supported versions, platform targets, maintenance state, and integration requirements before adoption. A listing is a discovery aid, not a compatibility or quality guarantee.
 
-**Repository links:** 436 unique repositories  
+**Repository links:** 437 unique repositories\
 **Last checked:** 2026-12-27, with `scripts/check_github.py`  
 **Metadata:** Primary language and SPDX license are GitHub-reported. `license not detected` means GitHub found no license file, and `NOASSERTION` means it found one it could not identify. In both cases, inspect the upstream license files before reuse.  
 **Scope:** GitHub repositories with source code, tools, templates, or complete games useful in at least one stage of game development. Non-repository tutorials, asset stores, and commercial products without a GitHub code repository are out of scope.
@@ -103,6 +103,7 @@ Use this path to avoid starting from an empty project:
 - [sbiermanlytle/iioengine](https://github.com/sbiermanlytle/iioengine) — iio Engine: A JavaScript game engine for HTML5 Canvas · JavaScript · MIT
 - [sdslabs/Rootex](https://github.com/sdslabs/Rootex) — An advanced C++ 3D game engine powering an in-production game yet to be announced · C++ · NOASSERTION
 - [skylicht-lab/skylicht-engine](https://github.com/skylicht-lab/skylicht-engine) — C++ game engine based on Irrlicht 3D, for both web and mobile platforms. · C++ · MIT
+- [SpaceCorps/Space3d](https://github.com/SpaceCorps/Space3d) — Rust 3D game engine with a scene editor and fixed-tick gameplay tests. · Rust · Apache-2.0
 - [vanyle/vectarine](https://github.com/vanyle/vectarine) — A free cross-platform game engine focusing on fast prototyping and having fun with Luau scripting · Luau · MIT
 - [willtobyte/carimbo](https://github.com/willtobyte/carimbo) — A 2D game engine developed in modern C++ using SDL, an Entity-Component-System (ECS) architecture, miniaudio, and Box2D. It features Lua scripting and is designed for web portability via WebAssembly · C++ · MIT
 
