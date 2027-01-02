@@ -123,7 +123,7 @@ Use this path to avoid starting from an empty project:
 - [mq003at/The-Return](https://github.com/mq003at/The-Return) — A sample game to test Unity framework · C# · license not detected
 - [msrgo96/ProjectVR](https://github.com/msrgo96/ProjectVR) — Unity C# Scripts for VR game sample · license not detected
 - [NomadWithoutAHome/Buckshot-Roulette-Decompiled](https://github.com/NomadWithoutAHome/Buckshot-Roulette-Decompiled) — Complete decompiled source code of the indie horror game Buckshot Roulette, extracted using Godot RE Tools. · license not detected
-- [opentestdriveunlimited/OpenTestDriveUnlimited](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited) — Open source port of Test Drive Unlimited (2006) · C++ · license not detected
+- [opentestdriveunlimited/OpenTestDriveUnlimited](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited) — Open source port of Test Drive Unlimited (2006) · C++ · GPL-3.0
 - [Patchthesock/GSRealTimeTestTool](https://github.com/Patchthesock/GSRealTimeTestTool) — GameSparks Real Time Testing Tool · C# · MIT
 - [Pico-Developer/PlatformSamples-Unity-SpaceArenaParty](https://github.com/Pico-Developer/PlatformSamples-Unity-SpaceArenaParty) — Space Arena Party is a multiplayer social game template project developed for the PICO platform. · C# · MIT
 - [pmgl/microstudio](https://github.com/pmgl/microstudio) — Free, open source game engine online · JavaScript · MIT
@@ -170,7 +170,7 @@ Use this path to avoid starting from an empty project:
 - [antzGames/Jolt-libGDX-vs-Godot](https://github.com/antzGames/Jolt-libGDX-vs-Godot) — A simple performance test that compares Jolt Physics on libGDX and Godot. · JavaScript · license not detected
 - [anuraghazra/Verly.js](https://github.com/anuraghazra/Verly.js) — Easy to integrate Verlet physics engine. · JavaScript · MIT
 - [BeRo1985/kraft](https://github.com/BeRo1985/kraft) — Kraft Physics Engine is an open source Object Pascal physics engine library that can be used in 3D games. · Pascal · license not detected
-- [bulletphysics/bullet3](https://github.com/bulletphysics/bullet3) — Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc. · C++ · NOASSERTION
+- [bulletphysics/bullet4](https://github.com/bulletphysics/bullet4) — Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc. · C++ · Apache-2.0
 - [DanielChappuis/reactphysics3d](https://github.com/DanielChappuis/reactphysics3d) — Open source C++ physics engine library in 3D · C++ · Zlib
 - [galacean/engine](https://github.com/galacean/engine) — A typescript interactive engine, support 2D, 3D, animation, physics, built on WebGL and glTF. · TypeScript · MIT
 - [Genbox/VelcroPhysics](https://github.com/Genbox/VelcroPhysics) — High performance 2D collision detection system with realistic physics responses. · C# · MIT
